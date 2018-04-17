@@ -6,7 +6,7 @@ Usage:
 
 using extern crate httimple;
 
-use httpimple.Server;
+use httimple.Server;
 
 fn main() {
   let mut app = Server("127.0.0.1", 98080);
