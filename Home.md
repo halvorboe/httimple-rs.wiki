@@ -6,11 +6,12 @@ Usage:
 
 using extern crate httimple;
 
-use httimple.Server;
+use httimple::server::Server;
 
 fn main() {
   let mut app = Server("127.0.0.1", 98080);
-  app.listen("/", "Hello world!"); 
+  app.get("/", "Hello world!"); 
+  app.start()
 }
 
 ```
